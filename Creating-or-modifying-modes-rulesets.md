@@ -75,7 +75,7 @@ self.rpc_details
 ------------------
 
 -- Runs at target fps, e.g. 60 times a second.
--- This is an internal update code of an gamemode. Don't modify it unless you know what it does!
+-- This is an internal update function of an gamemode. Don't modify it unless you know what it does!
 function GameMode:update(inputs, ruleset)
 
 -- This runs per GameMode:update().

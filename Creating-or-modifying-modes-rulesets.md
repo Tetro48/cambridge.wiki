@@ -54,7 +54,7 @@ self.draw_section_times
 self.draw_secondary_section_times
 --[boolean]
 self.big_mode
---[boolean] This only affects the versions where half-block mode is implemented.
+--[boolean] This only affects on versions where half-block mode is implemented.
 self.half_block_mode
 --[boolean] Initial Rotation System
 self.irs

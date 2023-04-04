@@ -43,7 +43,7 @@ self.enable_hold
 --[boolean]
 self.enable_hard_drop
 --[integer] How many pieces
-self.next_queue_length = 1
+self.next_queue_length
 --[boolean] If true, adds on top of the current gravity.
 self.additive_gravity
 --[boolean] NES-like lock behavior when on.

@@ -42,7 +42,9 @@ self.instant_soft_drop
 self.enable_hold
 --[boolean]
 self.enable_hard_drop
---[integer] How many pieces in the next queue? I do not recommend you ever modify it in runtime.
+--[integer] How many pieces in the next queue?
+-- I do not recommend you ever modify it in runtime to something
+-- higher than the one initially set up by mode's new function.
 self.next_queue_length
 --[boolean] If true, adds on top of the current gravity.
 self.additive_gravity

@@ -17,7 +17,7 @@ CustomMode.tagline = "Mode made for prerequisites showcase" -- Sort of descripti
 
 -- Init function
 function CustomMode:new()
-  self.super:new() -- Required if you're extending from GameMode.
+  self.super:new() -- Required if you're extending from GameMode. Otherwise, stuff could break.
   --insert mode init code here
 end
 

@@ -15,7 +15,7 @@ CustomMode.name = "Custom Mode" -- Mode name
 CustomMode.hash = "CustomMode" -- Identifier
 CustomMode.tagline = "Mode made for prerequisites showcase" -- Sort of description.
 
--- Init function (you can omit the override)
+-- Init function
 function CustomMode:new()
   self.super:new() -- Required if you're extending from GameMode.
   --insert mode init code here

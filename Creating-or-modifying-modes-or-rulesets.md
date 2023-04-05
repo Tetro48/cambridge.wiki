@@ -32,40 +32,56 @@ self.randomizer
 
 --[boolean]
 self.lock_drop
+
 --[boolean]
 self.lock_hard_drop
 --[boolean] Instant drop toggle
 self.instant_hard_drop
+
 --[boolean] Instant drop toggle
 self.instant_soft_drop
+
 --[boolean]
 self.enable_hold
+
 --[boolean]
 self.enable_hard_drop
+
 --[integer] How many pieces in the next queue?
 -- I do not recommend you ever modify it in runtime to something
 -- higher than the one initially set up by mode's new function.
 self.next_queue_length
+
 --[boolean] If true, adds on top of the current gravity.
 self.additive_gravity
+
 --[boolean] NES-like lock behavior when on.
 self.classic_lock
+
 --[boolean] Whether to draw section times.
 self.draw_section_times
+
 --[boolean] Whether to draw secondary section times.
 self.draw_secondary_section_times
---[boolean]
+
+--[boolean] BIG pieces
 self.big_mode
+
 --[boolean] This only affects on versions where half-block mode is implemented.
 self.half_block_mode
+
 --[boolean] Initial Rotation System
 self.irs
+
 --[boolean] Initial Hold System.
 self.ihs
+
 --[boolean]
 self.square_mode
---[boolean]
+
+--[boolean] Toggles the spin bonus with a condition: The piece can't move in 4 cardinal directions.
 self.immobile_spin_bonus
+
 --[string] This will show up in your Discord Activity.
 self.rpc_details
 ```

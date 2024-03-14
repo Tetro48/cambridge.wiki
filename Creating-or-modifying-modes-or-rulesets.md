@@ -16,13 +16,34 @@ CustomMode.hash = "CustomMode" -- Identifier
 CustomMode.tagline = "Mode made for prerequisites showcase" -- Sort of description.
 
 -- Init function
-function CustomMode:new()
-  self.super:new() -- Required if you're extending a mode, which is quite often GameMode. Otherwise, stuff could break.
+function CustomMode:new(secret_inputs, ...)
+  GameMode.new(self, secret_inputs, ...) -- Required if you're extending a mode, which is quite often GameMode. Otherwise, stuff could break.
   --insert mode init code here
 end
 
 -- This is always required.
 return CustomMode
+```
+
+### Static variables
+```lua
+--[string] Name of a mode.
+GameMode.name
+
+--[string] Mode ID.
+GameMode.hash
+
+--[string] Mode description/tagline.
+GameMode.tagline
+
+--[table of strings] Tags to sort a mode into
+GameMode.tags
+
+--[boolean, unsafe] This being true will make the replay select screen let you watch a replay
+-- without a corresponding ruleset, if an override is flagged on a replay file.
+-- I DO NOT RECOMMEND YOU SET IT TO TRUE UNLESS YOU KNOW WHY ARE YOU DOING THIS.
+GameMode.ruleset_override
+
 ```
 
 ### Some parameter variables
@@ -35,6 +56,7 @@ self.lock_drop
 
 --[boolean]
 self.lock_hard_drop
+
 --[boolean] Instant drop toggle
 self.instant_hard_drop
 
@@ -69,6 +91,9 @@ self.big_mode
 
 --[boolean] This only affects on versions where half-block mode is implemented.
 self.half_block_mode
+
+--[xy coordinate] [v0.4.3.8 or higher] Offsets the piece on spawn.
+self.piece_spawn_offset
 
 --[boolean] Initial Rotation System
 self.irs
@@ -119,7 +144,7 @@ function GameMode:whilePieceActive()
 -- component's draw call!
 function GameMode:transformScreen()
 
--- This usually doesn't need to be modified.
+-- Draws a background. This usually doesn't need to be modified.
 function GameMode:drawBackground()
 
 -- Draws a frame. Normally, this shall be left alone.
@@ -195,3 +220,5 @@ function GameMode:onHardDrop(dropped_row_count)
 -- Runs when you exit the running mode.
 function GameMode:onExit()
 ```
+
+

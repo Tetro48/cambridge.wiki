@@ -1,7 +1,5 @@
 \*Currently WIP\*
 
-## Modes
-
 ### Prerequisites
 
 

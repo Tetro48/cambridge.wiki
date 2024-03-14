@@ -5,7 +5,7 @@
 
 ```lua
 -- While you could copy everything from it, it's recommended that you extend from it.
-local GameMode = require "tetris.mode.gamemode"
+local GameMode = require "tetris.modes.gamemode"
 local CustomMode = GameMode:extend()
 
 -- These 3 must be set.

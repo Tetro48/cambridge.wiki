@@ -37,7 +37,7 @@ GameMode.tagline
 --[table of strings] Tags to sort a mode into
 GameMode.tags
 
---[boolean, unsafe] This being true will make the replay select screen let you watch a replay
+--[boolean/string, unsafe] This being assigned will make the replay select screen let you watch a replay
 -- without a corresponding ruleset, if an override is flagged on a replay file.
 -- I DO NOT RECOMMEND YOU SET IT TO TRUE UNLESS YOU KNOW WHY ARE YOU DOING THIS.
 GameMode.ruleset_override

@@ -196,7 +196,7 @@ function GameMode:onPieceLock(piece, cleared_row_count)
 -- Runs after GameMode:onPieceLock.
 function GameMode:updateScore(level, drop_bonus, rows)
 
--- Runs after the line clear.
+-- Runs during the line clear.
 function GameMode:onLineClear(cleared_row_count)
 
 -- Runs when line clear animation finishes.
